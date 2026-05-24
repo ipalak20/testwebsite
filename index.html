@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillHive: Community Buzzing with Knowledge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🐝 SkillHive</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#post">Share Skill</a></li>
+        <li><a href="#explore">Explore Skills</a></li>
+    </ul>
+</nav>
+
+<header id="home" class="hero">
+    <h1>SkillHive: Community Buzzing with Knowledge</h1>
+    <p>Share your talent. Request a skill. Grow together.</p>
+    <a href="#post" class="btn">Start Sharing</a>
+</header>
+
+<section id="post" class="post-section">
+    <h2>Share Your Skill</h2>
+    <form id="skillForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="text" id="skill" placeholder="Skill You're Offering" required>
+        <input type="text" id="need" placeholder="Skill You Want in Return" required>
+        <textarea id="details" placeholder="Describe your skill..." required></textarea>
+        <button type="submit" class="btn">Post Skill</button>
+    </form>
+</section>
+
+<section id="explore" class="explore">
+    <h2>Explore Skills</h2>
+    <div id="skillsContainer" class="skills-container"></div>
+</section>
+
+<footer>
+    <p>© 2025 SkillHive – A Community Buzzing with Knowledge 🐝</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
